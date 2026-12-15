@@ -1,0 +1,18 @@
+{
+  "balance": 1000.0,
+  "positions": {},
+  "last_ts": {
+    "BTCUSDT": 1797357599999,
+    "ETHUSDT": 1797357599999,
+    "BNBUSDT": 1797357599999,
+    "SOLUSDT": 1797357599999,
+    "XRPUSDT": 1797357599999
+  },
+  "last_price": {
+    "BTCUSDT": 45023.5,
+    "ETHUSDT": 1391.79,
+    "BNBUSDT": 432.5,
+    "SOLUSDT": 55.35,
+    "XRPUSDT": 0.7471
+  }
+}
