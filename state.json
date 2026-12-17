@@ -1,18 +1,28 @@
 {
-  "balance": 1000.0,
-  "positions": {},
+  "balance": 666.3333333333334,
+  "positions": {
+    "BNBUSDT": {
+      "entry": 435.05,
+      "qty": 0.7661954564609431,
+      "cost": 333.66666666666663,
+      "risk": 6.396119007314422,
+      "sl": 428.6538809926856,
+      "tp": 447.84223801462883,
+      "entry_time": "2026-12-17 01:59"
+    }
+  },
   "last_ts": {
-    "BTCUSDT": 1797469199999,
-    "ETHUSDT": 1797469199999,
-    "BNBUSDT": 1797469199999,
-    "SOLUSDT": 1797469199999,
-    "XRPUSDT": 1797469199999
+    "BTCUSDT": 1797494399999,
+    "ETHUSDT": 1797494399999,
+    "BNBUSDT": 1797494399999,
+    "SOLUSDT": 1797494399999,
+    "XRPUSDT": 1797494399999
   },
   "last_price": {
-    "BTCUSDT": 44373.33,
-    "ETHUSDT": 1370.29,
-    "BNBUSDT": 431.44,
-    "SOLUSDT": 54.45,
-    "XRPUSDT": 0.7345
+    "BTCUSDT": 45222.96,
+    "ETHUSDT": 1407.22,
+    "BNBUSDT": 434.9,
+    "SOLUSDT": 56.12,
+    "XRPUSDT": 0.756
   }
 }
