@@ -1,11 +1,11 @@
 # Paper Trading Status
-_Updated 2026-12-19 07:36 UTC_
+_Updated 2026-12-19 13:55 UTC_
 
-- Equity: **1020.22 USDT** (+2.02%)
-- Cash: 673.19 USDT
+- Equity: **1020.92 USDT** (+2.09%)
+- Cash: 1020.92 USDT
 
 ## Open trades
-- XRPUSDT: entry 0.7707, now 0.7942, SL 0.7779, TP 0.7966, unrealised +3.05%
+None
 
 ## Closed trades
-- Count: 3 | Win rate: 67% | Net PnL: +10.28 USDT
+- Count: 4 | Win rate: 75% | Net PnL: +20.92 USDT
