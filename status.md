@@ -1,11 +1,11 @@
 # Paper Trading Status
-_Updated 2026-12-20 20:32 UTC_
+_Updated 2026-12-21 00:17 UTC_
 
-- Equity: **1001.78 USDT** (+0.18%)
-- Cash: 668.26 USDT
+- Equity: **999.79 USDT** (-0.02%)
+- Cash: 999.79 USDT
 
 ## Open trades
-- SOLUSDT: entry 60.4500, now 60.3100, SL 59.5696, TP 62.2107, unrealised -0.23%
+None
 
 ## Closed trades
-- Count: 9 | Win rate: 44% | Net PnL: +2.88 USDT
+- Count: 10 | Win rate: 40% | Net PnL: -0.22 USDT
