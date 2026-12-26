@@ -1,11 +1,11 @@
 # Paper Trading Status
-_Updated 2026-12-26 02:48 UTC_
+_Updated 2026-12-26 09:33 UTC_
 
-- Equity: **1034.64 USDT** (+3.46%)
-- Cash: 689.31 USDT
+- Equity: **1030.96 USDT** (+3.10%)
+- Cash: 1030.96 USDT
 
 ## Open trades
-- BTCUSDT: entry 49939.9400, now 50013.4100, SL 49294.2889, TP 51231.2422, unrealised +0.15%
+None
 
 ## Closed trades
-- Count: 21 | Win rate: 57% | Net PnL: +34.47 USDT
+- Count: 22 | Win rate: 55% | Net PnL: +30.96 USDT
