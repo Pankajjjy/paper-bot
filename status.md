@@ -1,13 +1,13 @@
 # Paper Trading Status
-_Updated 2026-12-31 00:55 UTC_
+_Updated 2026-12-31 07:46 UTC_
 
-- Equity: **1018.09 USDT** (+1.81%)
-- Cash: 0.00 USDT
+- Equity: **1042.80 USDT** (+4.28%)
+- Cash: 7.11 USDT
 
 ## Open trades
-- BTCUSDT: entry 49646.7200, now 49999.9800, SL 48979.5359, TP 50981.0881, unrealised +0.71%
-- ETHUSDT: entry 1596.1800, now 1596.1800, SL 1572.1599, TP 1644.2203, unrealised +0.00%
-- BNBUSDT: entry 463.7000, now 463.7000, SL 458.9552, TP 473.1896, unrealised +0.00%
+- BTCUSDT: entry 51037.8600, now 50986.1700, SL 50282.0331, TP 52549.5138, unrealised -0.10%
+- ETHUSDT: entry 1641.4800, now 1642.8500, SL 1613.4658, TP 1697.5083, unrealised +0.08%
+- BNBUSDT: entry 470.5000, now 474.6000, SL 471.1688, TP 481.8277, unrealised +0.87%
 
 ## Closed trades
-- Count: 28 | Win rate: 43% | Net PnL: +16.69 USDT
+- Count: 31 | Win rate: 48% | Net PnL: +40.86 USDT
